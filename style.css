@@ -1,0 +1,215 @@
+/* -------------------------------
+   🌸 Cute Modern Portfolio Theme
+   Clean • Soft Pastel • Beginner Friendly
+-------------------------------- */
+
+/* COLORS */
+:root {
+  --bg: #fdf6fa;
+  --card: #ffffff;
+  --text: #333;
+  --accent: #ff9aba;
+  --accent-light: #ffd6e5;
+  --rose: #e66aa5;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* -------- HEADER -------- */
+
+.site-header {
+  background: linear-gradient(90deg, #ffb6d5, #ff9aba);
+  color: #fff;
+  padding: 35px 20px;
+  text-align: center;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.site-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.site-sub {
+  font-size: 15px;
+  opacity: 0.95;
+}
+
+
+.doodle {
+  margin-top: 10px;
+}
+
+/* -------- NAV -------- */
+
+.main-nav {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-link {
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--rose);
+  background: var(--accent-light);
+  border-radius: 20px;
+  transition: 0.25s;
+}
+
+.nav-link:hover {
+  background: var(--rose);
+  color: white;
+}
+
+.nav-link.current {
+  background: var(--rose);
+  color: white;
+}
+
+/* -------- MAIN LAYOUT -------- */
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+
+.card {
+  background: var(--card);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+
+
+.intro h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--rose);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* Centered profile picture */
+#profile_pic {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 15px auto 10px;
+  border: 4px solid var(--accent-light);
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.lead {
+  text-align: center;
+  font-size: 17px;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* signature */
+.signature {
+  margin-top: 12px;
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  color: #8c3d66;
+}
+
+/* -------- QUICK LINKS -------- */
+
+.small-cv h3 {
+  color: var(--rose);
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.small-cv ul {
+  list-style: none;
+  text-align: center;
+  font-size: 16px;
+}
+
+.small-cv li {
+  margin: 6px 0;
+}
+
+/* -------- BUTTON -------- */
+.btn {
+  background: var(--rose);
+  color: white;
+  padding: 12px 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: var(--accent);
+}
+
+/* -------- FORM -------- */
+
+label {
+  font-weight: 600;
+  margin: 10px 0;
+  display: block;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-top: 6px;
+  font-size: 15px;
+  background: #fffafb;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid var(--accent-light);
+}
+
+.form-msg {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* -------- FOOTER -------- */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+  color: white;
+  background: linear-gradient(90deg, #ffb6d5, #ff9aba);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
